@@ -2,9 +2,9 @@
 
 // create a new repository on the command line
 
-echo "# rust_project_001" >> README.md
+
 git init
-git add README.md
+git add .
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/ngcngc/rust_project_001.git
@@ -17,3 +17,44 @@ git remote add origin https://github.com/ngcngc/rust_project_001.git
 git branch -M main
 git push -u origin main
 
+//add file README.md
+
+echo "# rust_project_001" >> README.md 
+
+
+//Clone-pull-status-branch 
+
+git clone https://github.com/ngcngc/rust_project_001.git    | Clone the repository for the first time |
+git pull                                                    | Fetch the latest updates from the remote (after cloning) |
+git status                                                  | Check the current status |
+git branch                                                  | View the current branch |
+
+
+//This error occurs because the GitHub repository contains commits that
+ you don't have locally (possibly because the `git_tutorial.pdf` file was deleted previously).
+
+To resolve this, you have two options:
+
+ **Option 1: Merge (Recommended — keeps history)**
+Run this command to pull the changes from GitHub, then push again:
+
+git pull origin main --allow-unrelated-histories
+
+Then resolve any conflicts (if any), commit, and push:
+
+git add .
+git commit -m "Merge remote changes"
+git push -u origin main
+
+
+ **Option 2: Force Push (Overwrite — loses remote history)**
+If you want to **completely overwrite** the remote repository with your local code
+ (use this if you don't care about old files on the remote):
+
+git push -u origin main --force
+
+
+> **Warning:** `--force` will delete any changes on the remote that you haven't pulled yet.
+ Only use this when you are sure you want to overwrite.
+
+Which option would you like to use?
