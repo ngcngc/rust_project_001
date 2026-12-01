@@ -43,7 +43,7 @@ git pull origin main --allow-unrelated-histories
 Then resolve any conflicts (if any), commit, and push:
 
 git add .
-git commit -m "Merge remote changes"
+git commit -m "text"
 git push -u origin main
 
 
