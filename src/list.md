@@ -1,6 +1,6 @@
 ************************ LIST EXERCISE ************************
 
-ex1_01: 
+==== ex1_01: 
 Modify the program to print
 
 ========================
@@ -12,7 +12,7 @@ Language: Rust
 Engine: None
 ========================
 
-ex1_02:
+==== ex1_02:
 Write a program that declares
 - player_hp = 100
 - player_level = 1
