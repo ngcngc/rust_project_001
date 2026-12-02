@@ -1,6 +1,6 @@
 **************  GIT TUTORIAL *************
 
-=== create a new repository on the command line
+# create a new repository on the command line
 
 
 ```bash 
@@ -13,7 +13,7 @@ git push -u origin main
 ```
 
 
-=== push an existing repository from the command line
+# push an existing repository from the command line
 
 ```bash 
 git remote add origin https://github.com/ngcngc/rust_project_001.git
@@ -21,14 +21,14 @@ git branch -M main
 git push -u origin main
 ```
 
-//add file README.md
+# add file README.md
 ```bash 
 
 echo "# rust_project_001" >> README.md 
 ```
 
 
-=== Clone-pull-status-branch 
+# Clone-pull-status-branch 
 
 ```bash 
 
@@ -55,7 +55,7 @@ git branch
 | View the current branch |
 
 
-=== This error occurs because the GitHub repository contains commits that
+# This error occurs because the GitHub repository contains commits that
  you don't have locally (possibly because the `git_tutorial.pdf` file was deleted previously).
 
 To resolve this, you have two options:
@@ -86,11 +86,11 @@ git push -u origin main --force
 > **Warning:** `--force` will delete any changes on the remote that you haven't pulled yet.
  Only use this when you are sure you want to overwrite.
 
-=== Push Code to Git Daily
+# Push Code to Git Daily
 
 If you are working with Git and want to push code to your repository every day:
 
-#### Manual Method
+# Manual Method
 Each day, after finishing your work, run the following commands:
 
 ```bash 
@@ -100,7 +100,7 @@ git commit -m "Update work for [day/month/year]"
 git push origin <branch-name>
 ```
 
-#### Automated Method
+# Automated Method
 You can create a script (e.g., `daily-push.sh`) to automate the commit and push process:
 
 ```bash 
@@ -118,7 +118,7 @@ After creating the script, you can use a **Cron Job** to run it at a specific ti
 crontab -e
 ```
 
-### Add the following line to run the script every day at 10:00 AM:
+# Add the following line to run the script every day at 10:00 AM:
 
 ```bash 
 
