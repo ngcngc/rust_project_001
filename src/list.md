@@ -1,4 +1,4 @@
-********************** LIST EXERCISE **********************
+************************ LIST EXERCISE ************************
 
 ex1_01: 
 Modify the program to print
