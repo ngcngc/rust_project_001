@@ -1,4 +1,4 @@
-**************  GIT TUTORIAL *************
+# **************  GIT TUTORIAL *************
 
 # create a new repository on the command line
 
