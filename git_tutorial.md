@@ -31,16 +31,15 @@ echo "# rust_project_001" >> README.md
 # Clone-pull-status-branch 
 
 ```bash 
-
 git clone https://github.com/ngcngc/rust_project_001.git 
 ```  
-    | Clone the repository for the first time |
+| Clone the repository for the first time |
 
 ```bash 
 
 git pull
 ```                                                    
-    | Fetch the latest updates from the remote (after cloning) |
+| Fetch the latest updates from the remote (after cloning) |
 
 ```bash 
 
