@@ -30,7 +30,7 @@ Then print all the values to the screen.
 
 ```text
 Variable Master
-Tạo 10 biến với đủ kiểu dữ liệu đã học:
+Create 10 variables covering all the data types you have learned:
 - i32
 - u32
 - i8
@@ -41,36 +41,37 @@ Tạo 10 biến với đủ kiểu dữ liệu đã học:
 - char
 - &str
 - String
-In tất cả ra Terminal.
+Print them all to the terminal.
 ```
 
 ## ex2_02
 
 ```text
 Player Damage Simulator
-Khởi tạo:
+Initialize:
 - HP = 150
 - Max HP = 150
 - Level = 5
 - Speed = 300.0
 - Damage = 35
-Yêu cầu:
-1. Khai báo đúng kiểu dữ liệu.
-2. HP phải mutable.
-3. Trừ HP bằng damage.
-4. In HP trước và sau khi bị đánh.
-5. Tạo một constant Max HP.
-6. In thông tin nhân vật đẹp như bài trước.
+Requirements:
+
+1.Declare the correct data types.
+2.HP must be mutable.
+3.Subtract damage from HP.
+4.Print HP before and after taking damage.
+5.Create a Max HP constant.
+6.Print the character's info nicely, just like in the previous exercise.
 ```
 
 ### ex2_03
 ```text 
 Shadowing Challenge 
 
-Viết chương trình:
-- Ban đầu damage = 10.
-- Shadowing để tăng damage lên 15.
-- Shadowing tiếp để tăng damage lên 30.
-- In giá trị sau mỗi lần shadowing.
-Yêu cầu: Không dùng mut. Phải sử dụng shadowing đúng nghĩa.
+Write a program:
+1.Initially, damage = 10.
+2.Shadow to increase damage to 15.
+3.Shadow again to increase damage to 30.
+4.Print the value after each shadowing.
+Requirements: Do not use mut. Must use true shadowing.
 ```
