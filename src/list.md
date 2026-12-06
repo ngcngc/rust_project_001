@@ -75,3 +75,20 @@ Write a program:
 4.Print the value after each shadowing.
 Requirements: Do not use mut. Must use true shadowing.
 ```
+### ex2_04
+```text
+Mini Challenge — Player Combat v2
+
+Suppose a character has:
+. Max HP = 150
+. Initial HP = 150
+. Enemy Damage = 35
+. Player Defense = 10
+Requirements:
+1-Declare MAX_HP using const.
+2-Declare hp using let mut.
+3-Declare damage and defense without mut.
+4-Calculate actual damage taken = Damage - Defense.
+5-Subtract the actual damage taken from HP.
+Print HP before and after taking damage.
+```
