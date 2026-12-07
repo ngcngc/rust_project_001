@@ -92,3 +92,65 @@ Requirements:
 5-Subtract the actual damage taken from HP.
 Print HP before and after taking damage.
 ```
+### ex3_01
+```text
+Damage Calculator
+
+Declare:
+attack = 80
+defense = 25
+damage_multiplier = 2
+Calculate the damage after applying the multiplier and subtracting defense.
+
+Expected output: 135.
+```
+### ex3_02
+```text
+Player Status
+
+Declare:
+-hp = 75
+-mana = 20
+-has_potion = true
+
+Create three Boolean variables:
+-is_alive: HP is greater than 0.
+-can_cast_spell: HP is greater than 0 and Mana is at least 30.
+-can_survive: HP is greater than 0 or the player has a potion.
+
+Print all three results to the screen.
+```
+### ex3_03
+```text
+Movement Calculator
+
+A character has:
+-Movement speed speed = 5.0.
+-Movement time time = 3.0.
+-Sprint multiplier sprint_multiplier = 1.5.
+
+Calculate the distance traveled while sprinting.
+Formula:distance = speed × sprint_multiplier × time
+
+Expected output: 22.5.
+```
+### ex3_04
+```text
+Mini Challenge – Player Movement & Combat
+
+Write a program with the following variables:
+```Rust
+let mut hp: i32 = 100;
+let attack: i32 = 40;
+let defense: i32 = 15;
+let speed: f32 = 5.0;
+let sprint: bool = true;
+```
+Requirements:
+-Calculate the actual damage as attack - defense.
+-Subtract the damage from hp using the -= operator.
+-If sprint is true, multiply speed by 1.5.
+-Create a Boolean variable is_alive to check if HP is greater than 0.
+
+Print the character's HP, speed, and alive status.
+```
