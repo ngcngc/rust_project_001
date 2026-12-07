@@ -139,13 +139,13 @@ Expected output: 22.5.
 Mini Challenge – Player Movement & Combat
 
 Write a program with the following variables:
-```Rust
+
 let mut hp: i32 = 100;
 let attack: i32 = 40;
 let defense: i32 = 15;
 let speed: f32 = 5.0;
 let sprint: bool = true;
-```
+
 Requirements:
 -Calculate the actual damage as attack - defense.
 -Subtract the damage from hp using the -= operator.
