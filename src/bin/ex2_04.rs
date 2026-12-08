@@ -1,5 +1,4 @@
-fn main()
-{
+fn main() {
 	//Declare variables
 	const MAX_HP: i32 = 150;
 	let mut knight_hp: i32 =150;

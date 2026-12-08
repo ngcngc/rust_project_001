@@ -154,3 +154,55 @@ Requirements:
 
 Print the character's HP, speed, and alive status.
 ```
+### ex4_01
+```text
+HP Status Checker
+
+Declare:
+let hp: i32 = 20;
+
+Classification rules:
+-HP less than or equal to 0: Dead
+-HP from 1 to 30: Critical
+-HP from 31 to 70: Wounded
+-HP greater than 70: Healthy
+
+Print the corresponding status.
+```
+### ex4_02
+```text 
+Skill Requirement
+
+Declare:
+-let hp: i32 = 100;
+-let mana: i32 = 25;
+-let required_mana: i32 = 30;
+-let is_stunned: bool = false;
+
+The character can only use the skill when:
+-HP is greater than 0.
+-Mana meets the requirement.
+-The character is not stunned.
+
+Create a Boolean variable can_use_skill and print the result.
+
+Hint: Use && and !.
+```
+### ex4_03
+```text
+Player State Machine
+
+Declare:
+-let player_state: i32 = 2;
+
+Use match to handle the states:
+Value-State
+0-Idle
+1-Running
+2-Attacking
+3-Jumping
+4-Dead
+Other,Unknown State
+
+Requirement: Print the exact corresponding state.
+```

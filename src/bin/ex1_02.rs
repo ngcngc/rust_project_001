@@ -1,5 +1,4 @@
-fn main()
-{
+fn main() {
 	//Declare player variables
 	let player_hp: i32 = 100;
 	let player_level: i32 = 1;

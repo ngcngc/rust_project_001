@@ -1,5 +1,4 @@
-fn main()
-{
+fn main() {
 	//Declare variables
 	let attack: i32 = 80;
 	let defense: i32 = 25;

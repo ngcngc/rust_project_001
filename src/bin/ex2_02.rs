@@ -1,5 +1,4 @@
-fn main()
-{
+fn main() {
 	//Declare player variables
 	let mut hp: i32 = 150;
 	const MAX_HP: i32 = 150;

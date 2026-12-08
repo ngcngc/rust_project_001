@@ -1,5 +1,4 @@
-fn main()
-{
+fn main() {
 	//Declare damage variables
 	let damage: i32 = 10;
 	

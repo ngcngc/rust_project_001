@@ -1,5 +1,4 @@
-fn main()
-{
+fn main() {
 	//Declare variables
 	let hp: i32 = 75;
 	let mana: i32 = 20;

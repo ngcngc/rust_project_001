@@ -1,5 +1,4 @@
-fn main()
-{
+fn main() {
 	//Declare variables
 	let mut hp: i32 = 100;
 	let attack: i32 = 40;

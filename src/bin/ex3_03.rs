@@ -1,5 +1,4 @@
-fn main()
-{
+fn main() {
 	//Declare variables
 	let speed: f32 = 5.0;
 	let time: f32 = 3.0;
