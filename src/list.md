@@ -206,3 +206,52 @@ Other,Unknown State
 
 Requirement: Print the exact corresponding state.
 ```
+### ex5_01
+```test
+Countdown Timer
+
+Requirements:
+-Initialize countdown = 10.
+-Use while.
+-Print the numbers from 10 down to 1.
+
+When finished, print Start Game!.
+```
+### ex5_01
+```test
+Monster Scanner
+
+Declare:
+let monsters = [
+    "Goblin",
+    "Orc",
+    "Dead",
+    "Dragon",
+    "Dead",
+    "Slime"
+];
+
+Requirements:
+-Use for to iterate through the list.
+-If monster is "Dead", use continue to skip it.
+-Print the names of living monsters.
+
+When encountering "Dragon", also print Boss detected!.
+```
+### ex5_01
+```test
+Combat Simulator
+
+Declare:
+-let mut player_hp: i32 = 100;
+-let monster_damage: i32 = 30;
+-let mut turn: i32 = 1;
+
+Requirements:
+-Use loop.
+-Each turn, the monster deals 30 damage.
+-Print HP after each turn.
+-If HP is less than or equal to 0, print Player defeated! and stop the loop using break.
+-Increment turn after each turn.
+-Do not let HP drop below 0.
+```
