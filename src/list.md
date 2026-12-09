@@ -217,7 +217,7 @@ Requirements:
 
 When finished, print Start Game!.
 ```
-### ex5_01
+### ex5_02
 ```test
 Monster Scanner
 
@@ -238,7 +238,7 @@ Requirements:
 
 When encountering "Dragon", also print Boss detected!.
 ```
-### ex5_01
+### ex5_03
 ```test
 Combat Simulator
 
