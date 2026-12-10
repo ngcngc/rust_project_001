@@ -255,3 +255,42 @@ Requirements:
 -Increment turn after each turn.
 -Do not let HP drop below 0.
 ```
+### ex6_01
+```text 
+Damage Calculator
+
+Create function:
+fn calculate_damage(attack: i32, defense: i32) -> i32
+
+Requirements:
+- Get Attack and Defense.
+- Calculate Damage = Attack - Defense.
+- If Damage smaller 0, return 0.
+- Call function in main() and print result.
+```
+### ex6_02
+```text 
+Healing System
+
+Create function:
+fn heal_player(current_hp: i32, heal_amount: i32) -> i32
+
+Requirements:
+- Get HP current and healing amount
+- Healing amount added to HP.
+- Maximum HP is 100.
+- If HP surpasses 100, returns only 100.
+Example: HP = 80, Heal = 30 → result must be 100.
+```
+### ex6_03
+```text 
+Player Status
+
+Create function:
+fn is_alive(hp: i32) -> bool
+
+Requirements:
+- If HP larger 0, return true.
+- If HP equal to or less than 0, return false.
+- In main(), use result to print state Player.
+```
