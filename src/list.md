@@ -294,3 +294,15 @@ Requirements:
 - If HP equal to or less than 0, return false.
 - In main(), use result to print state Player.
 ```
+### ex7_01
+```text
+
+```
+### ex7_02
+```text
+
+```
+### ex7_03
+```text
+
+```
