@@ -296,13 +296,60 @@ Requirements:
 ```
 ### ex7_01
 ```text
+Ownership & Move
 
+Create a String:
+let player1 = String::from("Knight");
+
+Requirements:
+-Transfer ownership from player1 to player2.
+-Print player2.
+-Try printing player1, but leave that line commented out.
+-Explain why player1 can no longer be used.
 ```
 ### ex7_02
 ```text
+Borrowing
 
+Create a function:
+fn show_player(name: &String)
+
+Requirements:
+-Create player_name with the value "Dragon Knight".
+-Call the function using &player_name.
+-After calling the function, continue printing player_name.
+-Explain why the variable can still be used.
 ```
 ### ex7_03
 ```text
+Mutable Borrowing
 
+Create a function:
+fn take_damage(hp: &mut i32, damage: i32)
+
+Requirements:
+-The player has 100 HP.
+-Call the function to take 30 damage.
+-Take 50 more damage.
+-If HP is less than 0, set HP to 0.
+-Print HP after taking damage each time.
+```
+### ex7_04
+```text
+Mini Challenge: Player Combat v3
+
+Requiremetns:
+-Create function:
+-fn take_damage(hp: &mut i32, damage: i32)
+And do:
+Turn	HP before	Damage	HP after
+1	    100			30	    70
+2	    70			50	    20
+3	    20			50	    0
+-Then create more function:
+fn show_hp(hp: &i32)
+-
+
+This Function is onliy read HP and print to screen.
+Goal: A function borrow data to change (&mut), a function borrow data to đọc (&).
 ```
