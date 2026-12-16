@@ -353,3 +353,47 @@ fn show_hp(hp: &i32)
 This Function is onliy read HP and print to screen.
 Goal: A function borrow data to change (&mut), a function borrow data to đọc (&).
 ```
+### ex8_01
+```text
+Player Name
+
+Create function:
+fn show_name(name: &str)
+
+Requirement:
+1. Create a variable String name player_name, value "Dragon Knight".
+2. Create a string literal name boss_name, value "Fire Dragon".
+3. Call show_name() with both variable.
+4. After call function, continue in player_name and boss_name.
+Goal: Understand &str  can taking data from String and string literal.
+```
+### ex8_02
+```text
+Monster List
+
+Create function:
+fn show_monsters(monsters: &[&str])
+
+Requirement:
+1. Create Array include: "Goblin", "Orc", "Dragon", "Slime".
+2. Call function to show all Monster.
+3. Call function one more to  only show tow Monster first by Slice.
+Goal: Understand &[T] and syntax Range.
+```
+### ex8_03
+```text
+08.03 – First Word
+
+Create function:
+fn first_word(text: &str) -> &str
+
+Requirement:
+1. Receive an input string.
+2. Return first word before space.
+3. If havenot space, return all string.
+4. Print result in main().
+
+Suggest: You can use find(' ') to find position space and get String Slice.
+
+Goal: Combine &str, String Slice and Return Value.
+```

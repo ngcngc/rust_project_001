@@ -128,3 +128,32 @@ crontab -e
 1. **Make the script executable:** Run `chmod +x daily-push.sh` before using it.
 2. **SSH Keys:** Ensure your SSH keys are set up correctly so that `git push` doesn’t ask for a username/password in the cron job.
 3. **Conflicts:** Automated pushes may fail if there are remote changes that haven’t been pulled. Consider adding `git pull --rebase` at the start of your script if you are collaborating.
+
+# Common Git Status Icons in VS Code
+
+|:------|:--------------------------|:-----------------------------------------------------------|															
+|Icon	|Meaning					|Description												 |	
+|M		|Modified					|File has been changed since the last commit				 | 
+|U		|Untracked					|New file, not yet tracked by Git							 |
+|A		|Added						|File has been staged (git add) and is ready to commit		 | 
+|D		|Deleted					|File has been removed from the folder but not yet committed | 
+|R		|Renamed					|File has been renamed									     |
+|C		|Copied						|File has been copied                                        |
+|DD		|Deleted (both)				|Conflict: file was deleted in both branches                 | 
+|UU		|Unmerged (both)			|Conflict: both sides modified the same lines                |
+|AU		|Unmerged (add/modify)		|Conflict: one side added the file, the other modified it    |
+|UD		|Unmerged (modify/delete)	|Conflict: one side modified, the other deleted              |
+|DU		|Unmerged (deleted/add)		|Conflict: one side deleted, the other added                 |
+
+| Left | Center | Right |
+|:-----|:------:|------:|
+| 1    |   2    |     3 |
+| 4    |   5    |     6 |
+
+# Tips:
+```text
+- Click on each icon in the Source Control panel to filter by status
+- Green files = added / staged
+- Orange files = modified
+- Red files = deleted
+```

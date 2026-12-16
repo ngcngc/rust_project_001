@@ -15,7 +15,7 @@
 		let attack: i32 = 80;
 		let defense: i32 = 30;
 		
-		let damage = cal_damage(attack, defense);
+		let damage = calculate_damage(attack, defense);
 		
 		println!("==================\n");
 		println!("Damage: {}", damage);
