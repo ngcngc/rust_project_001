@@ -145,10 +145,14 @@ crontab -e
 |UD		|Unmerged (modify/delete)	|Conflict: one side modified, the other deleted              |
 |DU		|Unmerged (deleted/add)		|Conflict: one side deleted, the other added                 |
 
+```text
+Sytax create table:
+
 | Left | Center | Right |
 |:-----|:------:|------:|
 | 1    |   2    |     3 |
 | 4    |   5    |     6 |
+```
 
 # Tips:
 ```text
