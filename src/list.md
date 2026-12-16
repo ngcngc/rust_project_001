@@ -352,9 +352,8 @@ And do:
 ```text
 -Then create more function:
 fn show_hp(hp: &i32)
--
+-This Function is onliy read HP and print to screen.
 
-This Function is onliy read HP and print to screen.
 Goal: A function borrow data to change (&mut), a function borrow data to đọc (&).
 ```
 ### ex8_01
