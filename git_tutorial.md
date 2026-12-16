@@ -130,9 +130,9 @@ crontab -e
 3. **Conflicts:** Automated pushes may fail if there are remote changes that haven’t been pulled. Consider adding `git pull --rebase` at the start of your script if you are collaborating.
 
 # Common Git Status Icons in VS Code
-|		|							|															 |
+|Icon	|Meaning				    |Description									             |
 |:------|:--------------------------|:-----------------------------------------------------------|															
-|Icon	|Meaning					|Description												 |	
+|																		 						 |	
 |M		|Modified					|File has been changed since the last commit				 | 
 |U		|Untracked					|New file, not yet tracked by Git							 |
 |A		|Added						|File has been staged (git add) and is ready to commit		 | 
