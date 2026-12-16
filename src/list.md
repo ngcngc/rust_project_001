@@ -341,6 +341,7 @@ Mini Challenge: Player Combat v3
 Requiremetns:
 -Create function:
 -fn take_damage(hp: &mut i32, damage: i32)
+```
 And do:
 
 |Turn	|HP before	|Damage	 |HP after
@@ -348,6 +349,7 @@ And do:
 |1	    |100		|30	     |70	   |	
 |2	    |70			|50	     |20       |
 |3	    |20			|50	     |0        |
+```text
 -Then create more function:
 fn show_hp(hp: &i32)
 -
