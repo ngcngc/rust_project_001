@@ -344,7 +344,7 @@ Requiremetns:
 ```
 And do:
 
-|Turn	|HP before	|Damage	 |HP after
+|Turn	|HP before	|Damage	 |HP after |
 |:-----:|:---------:|:------:|:-------:|
 |1	    |100		|30	     |70	   |	
 |2	    |70			|50	     |20       |
@@ -399,4 +399,38 @@ Requirement:
 Suggest: You can use find(' ') to find position space and get String Slice.
 
 Goal: Combine &str, String Slice and Return Value.
+```
+### ex9_01
+```text
+Create Player
+
+Create struct Player :
+- name: String
+- hp: i32
+- mana: i32
+- damage: i32
+Create a character has name "Knight" with HP 100, Mana 50, Damage 20. Print all info.
+```
+### ex9_02
+```text
+Player Methods
+
+Write impl Player with three methods:
+- take_damage(&mut self, damage: i32): subtraction HP, Do not let HP fall below 0.
+- heal(&mut self, amount: i32): heal HP, maximum 100.
+- show_status(&self): show character's info.
+In main(), try to accept 40 damage, then heal 20 HP.
+```
+### ex9_03
+```text
+Constructor
+
+Write associated function:
+fn new(name: String) -> Player
+
+This function automatically creates a character with:
+- HP = 100
+- Mana = 50
+- Damage = 20
+Then use Player::new() to create character "Dragon Knight".
 ```
